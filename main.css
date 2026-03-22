@@ -1,0 +1,262 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+header{
+    background-color: white;
+    position: fixed;
+    z-index: 1000;
+    top: 0;
+    width: 100%;
+    
+}
+
+#logo{
+    width: 125px;
+}
+.nav-link{
+    color:#64A2D9;
+    padding:8px 15px;
+    border-radius:6px;
+    transition:0.3s;
+    font-size: 18px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+}
+.nav-link:hover{
+    background-color:  #2F4295; 
+    color:white;
+    transform: translateY(-1px);
+}
+.nav-link:active {
+    transform: translateY(0);
+    box-shadow: none;
+}
+#home-color{
+    color: #2F4295;
+    transition: 0.3s;
+}
+#home-color:hover{
+    color: white;
+}
+.btn-custom {
+    background-color: #2F4295;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 10px 20px;
+    transition: 0.3s;
+}
+.btn-custom:hover {
+    background-color: #25357A; 
+    transform: translateY(-1px);
+}
+.btn-custom:active {
+    transform: translateY(0);
+    box-shadow: none;
+}
+html, body {
+    height: 100%;
+}
+body{
+    background-color: #64A2D9 ;
+    font-family: 'Open Sans', sans-serif;
+}
+section{
+    background-color: #25357A;
+}
+#section1{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 60px;
+    
+}
+#titulo{   
+    border-bottom: 1px solid white;
+    margin-right: 10px;
+}
+.ti{
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: 50px;
+}
+#ti-color{
+    margin-left: 12px;
+    font-weight: bold;
+    color: #b6d8f7;
+}
+h2 {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+}
+h5 {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+}
+#tit{
+    display: flex;
+    flex-direction: row;
+    padding-left: 100px;
+}
+#texto{
+    color: white;
+    margin-left: 10px;
+    flex: 1;
+}
+#paragrafo{
+    margin-top: 10px;
+    font-size: 20px;
+}
+.botao{
+    border:2px solid white;
+    border-radius: 12px;
+    background-color: #25357A;
+    color: white;
+    padding: 7px 25px;
+    font-size: 18px;
+    transition: 0.3s;
+}
+.botao:hover{
+    background-color: white;
+    color: #25357A;
+    transform: translateY(-1px);
+}
+.botao:active {
+    transform: translateY(0);
+    box-shadow: none;
+}
+#imgFLF{
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    border-radius: 10px;
+}
+.section2{
+    padding: 20px;
+    margin: 20px;
+    border-radius: 10px;
+}
+#linha{
+    display: flex;
+    text-align: center;
+    align-items: center;
+}
+#linha hr {
+    flex: 1;
+    border: none;
+    border-top: 2px solid white;
+}
+
+#linha h2 {
+    margin: 0 10px;
+    color: white;
+}
+#tumblenail{
+    width:400px;
+    border-radius: 20px;
+}
+#video{
+    display: flex;
+    padding: 10px;
+    color: white;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+    align-items: center;
+    text-align: center; 
+}
+#desc p{
+    font-size: 20px;
+}
+
+.espaço{
+    padding-bottom: 40px;
+}
+.cards{
+    margin-bottom: 30px;
+}
+.card{
+    transition: transform 0.5s ease-in-out;
+}
+.card:hover{
+    transform: scale(1.1);
+}
+.mb-1{
+    color: white;
+}
+.mb-0{
+    color: white;
+}
+.feature-icon {
+  background: #eef4ff;
+  padding: 12px;
+  border-radius: 10px;
+}
+.feature-item:hover {
+  transform: translateX(8px);
+  transition: 0.3s;
+}
+.lista{
+    margin-top: 20px;
+}
+footer{
+    background-color: white;
+    margin-top: auto;
+    display: flex;
+    align-items: center;   
+}
+.redes{
+    transition: 0.3s;
+    margin-left: 15px;
+}
+.redes:hover{
+     filter: brightness(70%);
+}
+#insta{
+    width: 35px;
+}
+#face{
+    width: 30px;
+}
+#twit{
+    width: 30px;
+}
+#tube{
+    width: 35px;
+}
+.colu{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    
+}
+.cont{
+    display: flex;
+    flex-direction: row;
+    border-bottom: 1px solid gray;
+    padding-bottom: 15px;
+
+}
+.contatos{
+    margin-top: 20px;
+    border-right: 1px solid gray;
+    padding-left: 10px;
+    width: 50%;
+    text-align: center;
+}
+.divredes{ 
+    margin-top: 20px;
+    margin-left: 10px;
+    display: flex;
+    
+}
+.copy{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    
+    
+}
+
