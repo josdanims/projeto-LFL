@@ -1,0 +1,438 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <title>Cursos - Faculdade Luciano Feijão</title>
+    <link rel="stylesheet" href="cursos.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Open+Sans:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- HEADER -->
+    <header
+      class="d-flex flex-wrap align-items-center justify-content-center justify-content-md-between py-1 border-bottom"
+    >
+      <div class="col-md-3 mb-2 mb-md-0">
+        <img
+          src="imagens/Marca-FLF-2022-nome-preto.png"
+          alt="logo da FLF"
+          id="logo"
+        />
+      </div>
+      <ul class="nav col-12 col-md-auto mb-2 justify-content-center mb-md-0">
+        <li><a href="index.html" class="nav-link px-2">Inicio</a></li>
+        <li><a href="#" class="nav-link px-2">Sobre</a></li>
+        <li><a href="#" class="nav-link px-2" id="cursos-color">Cursos</a></li>
+        <li><a href="#" class="nav-link px-2">Contatos</a></li>
+      </ul>
+      <div class="col-md-3 text-end">
+        <button type="button" class="btn-custom">Inscreva-se</button>
+      </div>
+    </header>
+
+    <!-- SEÇÃO 1 -->
+    <section id="section1">
+      <div class="conteiner">
+        <div id="texto">
+          <div id="titulo">
+            <h2>Conheça os cursos da Faculdade Luciano Feijão</h2>
+          </div>
+          <div id="paragrafo">
+            <p>
+              A Faculdade Luciano Feijão oferece cursos presenciais e EAD em
+              diversas áreas do conhecimento, pensados para preparar você para
+              os desafios do mercado de trabalho. Com uma formação completa,
+              você desenvolve habilidades práticas e teóricas essenciais para
+              construir uma carreira sólida.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 2 -->
+    <section class="section2">
+      <div class="linha">
+        <hr />
+        <h2>Cursos Presenciais</h2>
+        <hr />
+      </div>
+      <div
+        id="carouselPresencial"
+        class="carousel slide"
+        data-bs-ride="carousel"
+      >
+        <div class="carousel-inner">
+          <!-- SLIDE PRINCIPAL -->
+          <div class="carousel-item active">
+            <div class="container py-4">
+              <div class="row g-4">
+
+                <div class="col-md-3">
+                  <div class="card h-100">
+                    <img src="imagens/enfermagem.jpg" class="card-img-top" />
+                    <div class="card-body">
+                      <h5>Enfermagem</h5>
+                      <p>Duração: 10 semestres (5 anos)</p>
+                      <p>Grau: Bacharel</p>
+                      <p>Carga Horária: 4.070h</p>
+                      <p>Turno: Matutino e Noturno</p>
+                      <a
+                        href="https://flucianofeijao.com.br/flf/?courses=enfermagem"
+                        class="btn btn-primary mt-auto"
+                        >Saiba mais</a
+                      >
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-md-3">
+                  <div class="card h-100">
+                    <img src="imagens/medicina.png" class="card-img-top" />
+                    <div class="card-body">
+                      <h5>Medicina</h5>
+                      <p>Duração: 12 semestres (6 anos)</p>
+                      <p>Grau: Bacharel</p>
+                      <p>Carga Horária: 8.580h</p>
+                      <p>Turno: Integral</p>
+                      <a
+                        href="https://flucianofeijao.com.br/flf/cursos/medicina/"
+                        class="btn btn-primary mt-auto"
+                        >Saiba mais</a
+                      >
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-md-3">
+                  <div class="card h-100">
+                    <img src="imagens/odontologia.png" class="card-img-top" />
+                    <div class="card-body">
+                      <h5>Odontologia</h5>
+                      <p>Duração: 10 semestres (5 anos)</p>
+                      <p>Grau: Bacharel</p>
+                      <p>Carga Horária: 4.500h</p>
+                      <p>Turno: Integral</p>
+                      <a
+                        href="https://flucianofeijao.com.br/flf/cursos/odontologia/"
+                        class="btn btn-primary mt-auto"
+                        >Saiba mais</a
+                      >
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-md-3">
+                  <div class="card h-100">
+                    <img src="imagens/psicologia.jpg" class="card-img-top" />
+                    <div class="card-body">
+                      <h5>Psicologia</h5>
+                      <p>Duração: 10 semestres (5 anos)</p>
+                      <p>Grau: Bacharel</p>
+                      <p>Carga Horária: 4.100h</p>
+                      <p>Turno: Noturno</p>
+                      <a
+                        href="https://flucianofeijao.com.br/flf/?courses=psicologia"
+                        class="btn btn-primary mt-auto"
+                        >Saiba mais</a
+                      >
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- SLIDE EXTRA -->
+          <div class="carousel-item extra">
+            <div class="container py-4">
+              <div class="row g-4">
+                <div class="col-md-3">
+                  <div class="card h-100">
+                    <img src="imagens/adm.jpg" class="card-img-top" />
+                    <div class="card-body">
+                      <h5>Administração</h5>
+                      <p>Duração: 8 semestres (4 anos)</p>
+                      <p>Grau: Bacharel</p>
+                      <p>Carga Horária: 3.300h</p>
+                      <p>Turno: Noturno</p>
+                      <a
+                        href="https://flucianofeijao.com.br/flf/?courses=administracao"
+                        class="btn btn-primary mt-auto"
+                        >Saiba mais</a
+                      >
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-md-3">
+                  <div class="card h-100">
+                    <img src="imagens/engenharia.jpg" class="card-img-top" />
+                    <div class="card-body">
+                      <h5>Engenharia Civil</h5>
+                      <p>Duração: 10 semestres (5 anos)</p>
+                      <p>Grau: Bacharel</p>
+                      <p>Carga Horária: 4.120h</p>
+                      <p>Turno: Noturno</p>
+                      <a
+                        href="https://flucianofeijao.com.br/flf/?courses=engenharia-civil"
+                        class="btn btn-primary mt-auto"
+                        >Saiba mais</a
+                      >
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-md-3">
+                  <div class="card h-100">
+                    <img
+                      src="imagens/arquitetura e urbanismo.png"
+                      class="card-img-top"
+                    />
+                    <div class="card-body">
+                      <h5>Arquitetura e Urbanismo</h5>
+                      <p>Duração: 10 semestres (5 anos)</p>
+                      <p>Grau: Bacharel</p>
+                      <p>Carga Horária: 3.800h</p>
+                      <p>Turno: Noturno</p>
+                      <a
+                        href="https://flucianofeijao.com.br/flf/?courses=arquitetura-e-urbanismo"
+                        class="btn btn-primary mt-auto"
+                        >Saiba mais</a
+                      >
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-md-3">
+                  <div class="card h-100">
+                    <img src="imagens/direito.jpg" class="card-img-top" />
+                    <div class="card-body">
+                      <h5>Direito</h5>
+                      <p>Duração: 10 semestres (5 anos)</p>
+                      <p>Grau: Bacharel</p>
+                      <p>Carga Horária: 4.300h</p>
+                      <p>Turno: Matutino e Noturno</p>
+                      <a
+                        href="https://flucianofeijao.com.br/flf/cursos/direito/"
+                        class="btn btn-primary mt-auto"
+                        >Saiba mais</a
+                      >
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- CONTROLES -->
+        <button
+          class="carousel-control-prev"
+          data-bs-target="#carouselPresencial"
+          data-bs-slide="prev"
+        >
+          <span class="carousel-control-prev-icon"></span>
+        </button>
+
+        <button
+          class="carousel-control-next"
+          data-bs-target="#carouselPresencial"
+          data-bs-slide="next"
+        >
+          <span class="carousel-control-next-icon"></span>
+        </button>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 3 -->
+    <section class="section2">
+      <div class="linha">
+        <hr />
+        <h2>Cursos EAD</h2>
+        <hr />
+      </div>
+      <div
+        id="carouselEad"
+        class="carousel slide"
+        data-bs-ride="carousel"
+      >
+        <div class="carousel-inner">
+          <!-- SLIDE PRINCIPAL -->
+          <div class="carousel-item active">
+            <div class="container py-4">
+              <div class="row g-4">
+                <div class="col-md-3">
+                  <div class="card">
+                    <img
+                      src="imagens/administracao-ead.jpg"
+                      class="card-img-top"
+                    />
+                    <div class="card-body">
+                      <h5>Administração</h5>
+                      <p>Duração: 8 semestres (4 anos)</p>
+                      <p>Grau: Bacharel</p>
+                      <p>Carga Horária: 3.340h</p>
+                      <a
+                        href="https://flucianofeijao.com.br/flf/cursos/administracao-ead/"
+                        class="btn btn-primary w-100"
+                        >Saiba mais</a
+                      >
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-md-3">
+                  <div class="card">
+                    <img src="imagens/pedagogia.jpg" class="card-img-top" />
+                    <div class="card-body">
+                      <h5>Pedagogia</h5>
+                      <p>Duração: 8 semestres (4 anos)</p>
+                      <p>Grau: Licenciatura</p>
+                      <p>Carga Horária: 3.240h</p>
+                      <a
+                        href="https://flucianofeijao.com.br/flf/cursos/pedagogia/"
+                        class="btn btn-primary w-100"
+                        >Saiba mais</a
+                      >
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-md-3">
+                  <div class="card">
+                    <img src="imagens/educacaofisica.jpg" class="card-img-top" />
+                    <div class="card-body">
+                      <h5>Educação Física</h5>
+                      <p>Duração: 8 semestres (4 anos)</p>
+                      <p>Grau: Bacharel</p>
+                      <p>Carga Horária: 3.200h</p>
+                      <a
+                        href="https://flucianofeijao.com.br/flf/cursos/ed-fisica/"
+                        class="btn btn-primary w-100"
+                        >Saiba mais</a
+                      >
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-md-3">
+                  <div class="card">
+                    <img src="imagens/recursoshumanos.jpg" class="card-img-top" />
+                    <div class="card-body">
+                      <h5>Recursos Humanos</h5>
+                      <p>Duração: 4 semestres (2 anos)</p>
+                      <p>Grau: Tecnólogo</p>
+                      <p>Carga Horária: 1.900h</p>
+                      <a
+                        href="https://flucianofeijao.com.br/flf/cursos/recursos-humanos/"
+                        class="btn btn-primary w-100"
+                        >Saiba mais</a
+                      >
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- SLIDE EXTRA -->
+          <div class="carousel-item extra">
+            <div class="container py-4">
+              <div class="row g-4">
+                <div class="col-md-3">
+                  <div class="card">
+                    <img src="imagens/servicosocial.jpg" class="card-img-top" />
+                    <div class="card-body">
+                      <h5>Serviço Social</h5>
+                      <p>Duração: 8 semestres (4 anos)</p>
+                      <p>Grau: Bacharel</p>
+                      <p>Carga Horária: 3.000h</p>
+                      <a
+                        href="https://flucianofeijao.com.br/flf/cursos/servico-social/"
+                        class="btn btn-primary w-100"
+                        >Saiba mais</a
+                      >
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- CONTROLES -->
+        <button
+          class="carousel-control-prev"
+          data-bs-target="#carouselEad"
+          data-bs-slide="prev"
+        >
+          <span class="carousel-control-prev-icon"></span>
+        </button>
+
+        <button
+          class="carousel-control-next"
+          data-bs-target="#carouselEad"
+          data-bs-slide="next"
+        >
+          <span class="carousel-control-next-icon"></span>
+        </button>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="colu">
+        <div class="cont">
+          <div class="contatos">
+            <p>
+              Rua José Lopes Ponte, 400 | Dom Expedito | Sobral-CE | CEP:
+              62050-215 | (88) 3112-1001
+            </p>
+          </div>
+          <div class="divredes">
+            <h3>Redes Sociais:</h3>
+            <a href="https://www.instagram.com/flfeijao/"
+              ><img
+                src="imagens/instagram.png"
+                alt="instagram da FLF"
+                id="insta"
+                class="redes"
+            /></a>
+            <a href="https://www.facebook.com/flfeijao?locale=pt_BR"
+              ><img
+                src="imagens/facebook.png"
+                alt="facebook da FLF"
+                id="face"
+                class="redes"
+            /></a>
+            <a href="https://x.com/flfeijao"
+              ><img
+                src="imagens/twitter.png"
+                alt="twitter da FLF"
+                id="twit"
+                class="redes"
+            /></a>
+            <a href="https://www.youtube.com/@flfeijao"
+              ><img
+                src="imagens/youtube.png"
+                alt="youtube da FLF"
+                id="tube"
+                class="redes"
+            /></a>
+          </div>
+        </div>
+        <div class="copy">
+          <p>Copyright&copy; 2026 - Faculdade Luciano Feijão</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

@@ -1,0 +1,209 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+h2 {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+}
+h5 {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+}
+header{
+    background-color: white;
+    position: fixed;
+    z-index: 1000;
+    top: 0;
+    width: 100%;
+    
+}
+
+#logo{
+    width: 125px;
+}
+.nav-link{
+    color:#64A2D9;
+    padding:8px 15px;
+    border-radius:6px;
+    transition:0.3s;
+    font-size: 18px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+}
+.nav-link:hover{
+    background-color:  #2F4295; 
+    color:white;
+    transform: translateY(-1px);
+}
+.nav-link:active {
+    transform: translateY(0);
+    box-shadow: none;
+}
+#cursos-color{
+    color: #2F4295;
+    transition: 0.3s;
+}
+#cursos-color:hover{
+    color: white;
+}
+.btn-custom {
+    background-color: #2F4295;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 10px 20px;
+    transition: 0.3s;
+}
+.btn-custom:hover {
+    background-color: #25357A; 
+    transform: translateY(-1px);
+}
+.btn-custom:active {
+    transform: translateY(0);
+    box-shadow: none;
+}
+html, body {
+    height: 100%;
+}
+body{
+    background-color: #64A2D9 ;
+    font-family: 'Open Sans', sans-serif;
+    display: flex;
+    flex-direction: column;
+    
+}
+
+
+#section1{
+    background-image: linear-gradient(
+        rgba(47, 66, 149, 0.7),
+        rgba(47, 66, 149, 0.7)
+    ),
+    url("imagens/labimg.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 80vh;
+}
+#conteiner{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;  
+}
+#texto{
+    margin-top: 20vh;
+    margin-left: 2vh;
+    color: white;
+    width: 60%;
+}
+#texto h2{   
+    border-bottom: 1px solid white;
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+#texto p{
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+
+.section2{
+    padding: 5vh;
+    margin: 5vh;
+    border-radius: 10px;
+    background-color: #2F4295;
+}
+.linha{
+    display: flex;
+    text-align: center;
+    align-items: center;
+}
+.linha hr {
+    flex: 1;
+    border: none;
+    border-top: 2px solid white;
+}
+
+.linha h2 {
+    margin: 0 10px;
+    color: white;
+}
+.card{
+    transition: transform 0.5s ease-in-out;
+}
+.card:hover{
+    transform: scale(1.1);
+}
+.card-body{
+    display: flex;
+    flex-direction: column;
+}
+.carousel-control-prev{
+    left: -10vh;
+}
+
+.carousel-control-next{
+    right: -10vh;
+}
+
+
+footer{
+    background-color: white;
+    margin-top: auto;
+    display: flex;
+    align-items: center;   
+}
+.redes{
+    transition: 0.3s;
+    margin-left: 15px;
+}
+.redes:hover{
+     filter: brightness(70%);
+}
+#insta{
+    width: 35px;
+}
+#face{
+    width: 30px;
+}
+#twit{
+    width: 30px;
+}
+#tube{
+    width: 35px;
+}
+.colu{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    
+}
+.cont{
+    display: flex;
+    flex-direction: row;
+    border-bottom: 1px solid gray;
+    padding-bottom: 15px;
+
+}
+.contatos{
+    margin-top: 20px;
+    border-right: 1px solid gray;
+    padding-left: 10px;
+    width: 50%;
+    text-align: center;
+}
+.divredes{ 
+    margin-top: 20px;
+    margin-left: 10px;
+    display: flex;
+    
+}
+.copy{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    
+    
+}
+
